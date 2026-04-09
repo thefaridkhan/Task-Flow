@@ -3,6 +3,8 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { toast } from "react-toastify";
 import { signUp } from "../../services/usersignup";
+import { useRouter } from "next/navigation";
+
 
 
 const Signup = () => {
@@ -12,6 +14,7 @@ const Signup = () => {
     password: "",
     about: ""
   })
+  const router = useRouter();
   async function dosubmit(event) {
     event.preventDefault()
     console.log(data)
@@ -28,6 +31,7 @@ const Signup = () => {
       toast.success("User is registered successfully", {
         position: "top-center"
       })
+      router.push(`/profile/${result?.data?.id || "user"}`)
 
     } catch (error) {
       console.log(error);

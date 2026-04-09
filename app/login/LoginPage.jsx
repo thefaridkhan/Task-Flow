@@ -124,7 +124,7 @@ const  LoginPage = () => {
 
           {/* Signup */}
           <p className="text-center text-gray-400 text-sm">
-            Don't have an account?{" "}
+            Don&apos;t have an account?{" "}
             <Link
               href="/signup"
               className="text-[#2ED3A0] font-medium hover:underline"
